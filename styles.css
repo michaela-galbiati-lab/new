@@ -8,3 +8,29 @@
 .kicker{text-transform:none}
 @media(min-width:761px){.grid.industries{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1150px){.grid.industries{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Identidade original C2: arquivos vetoriais preservados, sem recorte ou deformação. */
+.head .brand{flex:0 0 auto;display:flex;align-items:center;line-height:0}
+.brand-logo{display:block;width:100%;height:auto;object-fit:contain}
+.head .brand-logo{width:220px}
+.drawer-head .brand-logo{width:212px;max-width:100%}
+.footer-cols .brand{display:inline-flex;max-width:220px;line-height:0;margin:0 0 12px}
+.footer-cols .brand-logo{width:220px;max-width:100%}
+.header-actions{display:flex;gap:8px;align-items:center;flex-shrink:0}
+.header-actions .button{white-space:nowrap}
+.header-actions .workspace-link{color:#075cae;background:#e6f4ff;border:1px solid #bfdbef}
+.header-actions .workspace-link:hover{background:#d7ebff}
+.drawer-inner nav .drawer-workspace{color:#075cae}
+.drawer-workspace small{display:block;color:#53708a;font-size:.78rem;margin-top:6px;font-weight:500}
+.workspace-section{background:#f7fbff}
+.workspace-card{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:42px;align-items:center;border-radius:24px;background:#fff;border:1px solid #cce3f5;padding:42px;box-shadow:0 15px 50px #0c48760c}
+.workspace-content .button{margin-top:12px}
+.workspace-preview{background:linear-gradient(145deg,#071f3d,#104879);color:#e8f7ff;border-radius:18px;padding:35px 25px;min-height:280px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.workspace-preview img{display:block;width:min(290px,100%);height:auto;margin-bottom:16px}
+.workspace-preview span{letter-spacing:2px;font-weight:750;color:#55dcec;font-size:.8rem}
+.workspace-preview p{line-height:1.8;font-size:1.12rem;color:#e8f7ff;margin:15px 0}
+.workspace-preview small{color:#c6e2fa}
+@media(max-width:1180px){.head .brand-logo{width:192px}.header-actions .button{font-size:.76rem;padding:10px 12px}.head nav{gap:10px}}
+@media(max-width:1050px){.head{flex-wrap:nowrap;min-height:68px;padding:9px 0}.head nav,.header-actions{display:none!important}#menu{display:flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0}}
+@media(max-width:760px){.head .brand-logo{width:192px;max-width:calc(100vw - 100px)}.workspace-card{grid-template-columns:1fr;padding:24px;gap:25px}.workspace-preview{min-height:230px;padding:25px 20px}.workspace-preview img{width:min(250px,100%)}}
+@media(max-width:1050px){#menu{background:#fff;border:1px solid #cce3f5;border-radius:12px;color:#0766d8;cursor:pointer}}
