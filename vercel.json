@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "mkdir -p dist && cp index.html styles.css app.js proposal.js favicon.png dist/ && cp -R images dist/",
+  "buildCommand": "mkdir -p dist && cp index.html styles.css app.js proposal.js favicon.png dist/ && cp -R images brand dist/",
   "installCommand": "",
   "outputDirectory": "dist"
 }
